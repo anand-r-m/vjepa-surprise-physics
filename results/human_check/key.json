@@ -1,0 +1,917 @@
+{
+ "seed": 20261224,
+ "viewers": {
+  "1": [
+   "64be1ada7faf",
+   "38ce3ee940da",
+   "eaf5c105e67a",
+   "82806beec820",
+   "c1c8f435749c",
+   "185c9860cb38",
+   "27d80bf4c739",
+   "dcae8c91ad11",
+   "2561bcfa4c4b",
+   "3f1ad83ddd2f",
+   "ed546cc36dde",
+   "cdb3f736432b",
+   "1ba6ca4533f8",
+   "7b2b37186c5e",
+   "813ec27fe9b8",
+   "7721de5c01dc",
+   "77a97bb4f03e",
+   "bd326824464f",
+   "09676791edb8",
+   "651bf3d3c110"
+  ],
+  "2": [
+   "a693cfbad1df",
+   "1f7d7cac8b7a",
+   "921b6d49a1e0",
+   "d454938de892",
+   "37a0dca2c677",
+   "8dbb78beb2ec",
+   "73fd335c5fe5",
+   "37f7a9436041",
+   "421afc3cbfcc",
+   "f41e9114cc9b",
+   "6f1358d26d8c",
+   "279df393621f",
+   "19628e7c9506",
+   "e464a36a1fe2",
+   "84938d9169cb",
+   "bda926d695d3",
+   "2e3500de2482",
+   "b97f1a9b385d",
+   "8913dff5c23c",
+   "062880f63964"
+  ],
+  "3": [
+   "ac57caaee9ae",
+   "9dcbef40e171",
+   "3e73c9138ac6",
+   "425c90ebd264",
+   "5317db3b5d9e",
+   "12d3e8e7b694",
+   "fe065b678eb8",
+   "283917590312",
+   "bb55cfcbad46",
+   "f120ae48b17f",
+   "3264aed550bc",
+   "2ebb9bce7338",
+   "c4c0b9066797",
+   "7be018018258",
+   "fb92f1e6e103",
+   "9ebf1a984007",
+   "f24e3ca28058",
+   "87f0ce4df43f",
+   "c58ed57843aa",
+   "c86d37bbb428"
+  ],
+  "4": [
+   "3338738d7987",
+   "076c8463f1c2",
+   "dfd2b081b4c1",
+   "d3f38c07e1d0",
+   "e6ccf18929b9",
+   "018ce4005269",
+   "924d095b3865",
+   "05a353fbce76",
+   "6e592d2d879c",
+   "f4e33bccd4f1",
+   "90dcd60ef438",
+   "01a32d5813a2",
+   "c0e2105f2a17",
+   "2aa8b21bb17b",
+   "49e0f71474d7",
+   "c7dfab493416",
+   "4991d09cce21",
+   "894378463d60",
+   "d6faa17d4ab5",
+   "8be11432a8a4"
+  ],
+  "5": [
+   "5321b0c73cc9",
+   "d18012b1cb4a",
+   "40d6c2077446",
+   "c6e2cdf90535",
+   "83a9bf205a61",
+   "044da2de3c62",
+   "d70267e50cb6",
+   "d827b253f53e",
+   "fc83a7ab96e3",
+   "0c541d56dc48",
+   "8ebf03f6d867",
+   "194f57571fb6",
+   "497bcda6bb93",
+   "b7e582373218",
+   "d6687c6e0f96",
+   "700337c5a60a",
+   "a829539897bb",
+   "b57c51dbdc9a",
+   "189718203017",
+   "2e09aa5eb7b5"
+  ]
+ },
+ "clips": {
+  "64be1ada7faf": {
+   "property": "solidity",
+   "scene": 1012,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "solidity_1012_A1_cut.npz"
+  },
+  "38ce3ee940da": {
+   "property": "solidity",
+   "scene": 1005,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "solidity_1005_B1_cam2.npz"
+  },
+  "eaf5c105e67a": {
+   "property": "support",
+   "scene": 1003,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "support_1003_B1_cut.npz"
+  },
+  "82806beec820": {
+   "property": "solidity",
+   "scene": 1007,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "solidity_1007_B2_cam2.npz"
+  },
+  "c1c8f435749c": {
+   "property": "permanence",
+   "scene": 1001,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "permanence_1001_B2_cam2.npz"
+  },
+  "185c9860cb38": {
+   "property": "solidity",
+   "scene": 1001,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "solidity_1001_B2_cam1.npz"
+  },
+  "27d80bf4c739": {
+   "property": "support",
+   "scene": 1005,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "support_1005_A2_cam2.npz"
+  },
+  "dcae8c91ad11": {
+   "property": "permanence",
+   "scene": 1004,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "permanence_1004_A2_cam1.npz"
+  },
+  "2561bcfa4c4b": {
+   "property": "support",
+   "scene": 1010,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "support_1010_A1_cam1.npz"
+  },
+  "3f1ad83ddd2f": {
+   "property": "permanence",
+   "scene": 1003,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "permanence_1003_A1_cam1.npz"
+  },
+  "ed546cc36dde": {
+   "property": "support",
+   "scene": 1008,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "support_1008_A2_cam1.npz"
+  },
+  "cdb3f736432b": {
+   "property": "support",
+   "scene": 1007,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "support_1007_A1_cut.npz"
+  },
+  "1ba6ca4533f8": {
+   "property": "permanence",
+   "scene": 1002,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "permanence_1002_A1_cam1.npz"
+  },
+  "7b2b37186c5e": {
+   "property": "solidity",
+   "scene": 1006,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "solidity_1006_B1_cam1.npz"
+  },
+  "813ec27fe9b8": {
+   "property": "permanence",
+   "scene": 1009,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "permanence_1009_A2_cut.npz"
+  },
+  "7721de5c01dc": {
+   "property": "permanence",
+   "scene": 1008,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "permanence_1008_B2_cam2.npz"
+  },
+  "77a97bb4f03e": {
+   "property": "solidity",
+   "scene": 1003,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "solidity_1003_B1_cut.npz"
+  },
+  "bd326824464f": {
+   "property": "support",
+   "scene": 1004,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "support_1004_B2_cut.npz"
+  },
+  "09676791edb8": {
+   "property": "support",
+   "scene": 1006,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "support_1006_B1_cam2.npz"
+  },
+  "651bf3d3c110": {
+   "property": "permanence",
+   "scene": 1006,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "permanence_1006_A2_cut.npz"
+  },
+  "a693cfbad1df": {
+   "property": "support",
+   "scene": 1001,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "support_1001_A2_cut.npz"
+  },
+  "1f7d7cac8b7a": {
+   "property": "solidity",
+   "scene": 1010,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "solidity_1010_A1_cut.npz"
+  },
+  "921b6d49a1e0": {
+   "property": "solidity",
+   "scene": 1007,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "solidity_1007_A1_cut.npz"
+  },
+  "d454938de892": {
+   "property": "support",
+   "scene": 1006,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "support_1006_B2_cam2.npz"
+  },
+  "37a0dca2c677": {
+   "property": "permanence",
+   "scene": 1001,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "permanence_1001_B2_cut.npz"
+  },
+  "8dbb78beb2ec": {
+   "property": "support",
+   "scene": 1008,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "support_1008_B1_cut.npz"
+  },
+  "73fd335c5fe5": {
+   "property": "support",
+   "scene": 1002,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "support_1002_B1_cam1.npz"
+  },
+  "37f7a9436041": {
+   "property": "support",
+   "scene": 1003,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "support_1003_B2_cam1.npz"
+  },
+  "421afc3cbfcc": {
+   "property": "solidity",
+   "scene": 1011,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "solidity_1011_B1_cam2.npz"
+  },
+  "f41e9114cc9b": {
+   "property": "solidity",
+   "scene": 1009,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "solidity_1009_B1_cam2.npz"
+  },
+  "6f1358d26d8c": {
+   "property": "solidity",
+   "scene": 1006,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "solidity_1006_A2_cam1.npz"
+  },
+  "279df393621f": {
+   "property": "solidity",
+   "scene": 1000,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "solidity_1000_A1_cam1.npz"
+  },
+  "19628e7c9506": {
+   "property": "permanence",
+   "scene": 1002,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "permanence_1002_A2_cam2.npz"
+  },
+  "e464a36a1fe2": {
+   "property": "support",
+   "scene": 1009,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "support_1009_A1_cam2.npz"
+  },
+  "84938d9169cb": {
+   "property": "permanence",
+   "scene": 1005,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "permanence_1005_A2_cam1.npz"
+  },
+  "bda926d695d3": {
+   "property": "solidity",
+   "scene": 1003,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "solidity_1003_B1_cam1.npz"
+  },
+  "2e3500de2482": {
+   "property": "permanence",
+   "scene": 1000,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "permanence_1000_B2_cam2.npz"
+  },
+  "b97f1a9b385d": {
+   "property": "permanence",
+   "scene": 1004,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "permanence_1004_A1_cam1.npz"
+  },
+  "8913dff5c23c": {
+   "property": "permanence",
+   "scene": 1009,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "permanence_1009_B2_cut.npz"
+  },
+  "062880f63964": {
+   "property": "permanence",
+   "scene": 1007,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "permanence_1007_A2_cut.npz"
+  },
+  "ac57caaee9ae": {
+   "property": "permanence",
+   "scene": 1003,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "permanence_1003_B1_cut.npz"
+  },
+  "9dcbef40e171": {
+   "property": "support",
+   "scene": 1010,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "support_1010_B1_cut.npz"
+  },
+  "3e73c9138ac6": {
+   "property": "solidity",
+   "scene": 1010,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "solidity_1010_B2_cam1.npz"
+  },
+  "425c90ebd264": {
+   "property": "support",
+   "scene": 1004,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "support_1004_A2_cam2.npz"
+  },
+  "5317db3b5d9e": {
+   "property": "support",
+   "scene": 1005,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "support_1005_B2_cam1.npz"
+  },
+  "12d3e8e7b694": {
+   "property": "solidity",
+   "scene": 1000,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "solidity_1000_B1_cut.npz"
+  },
+  "fe065b678eb8": {
+   "property": "solidity",
+   "scene": 1009,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "solidity_1009_A2_cam1.npz"
+  },
+  "283917590312": {
+   "property": "permanence",
+   "scene": 1007,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "permanence_1007_B1_cam2.npz"
+  },
+  "bb55cfcbad46": {
+   "property": "permanence",
+   "scene": 1008,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "permanence_1008_B2_cut.npz"
+  },
+  "f120ae48b17f": {
+   "property": "solidity",
+   "scene": 1001,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "solidity_1001_A2_cam2.npz"
+  },
+  "3264aed550bc": {
+   "property": "solidity",
+   "scene": 1012,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "solidity_1012_A2_cam1.npz"
+  },
+  "2ebb9bce7338": {
+   "property": "permanence",
+   "scene": 1001,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "permanence_1001_B1_cam1.npz"
+  },
+  "c4c0b9066797": {
+   "property": "support",
+   "scene": 1003,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "support_1003_A1_cut.npz"
+  },
+  "7be018018258": {
+   "property": "permanence",
+   "scene": 1004,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "permanence_1004_A1_cam2.npz"
+  },
+  "fb92f1e6e103": {
+   "property": "solidity",
+   "scene": 1011,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "solidity_1011_A1_cut.npz"
+  },
+  "9ebf1a984007": {
+   "property": "permanence",
+   "scene": 1005,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "permanence_1005_A1_cam1.npz"
+  },
+  "f24e3ca28058": {
+   "property": "support",
+   "scene": 1001,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "support_1001_B2_cam2.npz"
+  },
+  "87f0ce4df43f": {
+   "property": "solidity",
+   "scene": 1007,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "solidity_1007_A1_cam2.npz"
+  },
+  "c58ed57843aa": {
+   "property": "support",
+   "scene": 1007,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "support_1007_B2_cam2.npz"
+  },
+  "c86d37bbb428": {
+   "property": "support",
+   "scene": 1009,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "support_1009_A2_cam1.npz"
+  },
+  "3338738d7987": {
+   "property": "permanence",
+   "scene": 1002,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "permanence_1002_A2_cut.npz"
+  },
+  "076c8463f1c2": {
+   "property": "support",
+   "scene": 1006,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "support_1006_A2_cam2.npz"
+  },
+  "dfd2b081b4c1": {
+   "property": "support",
+   "scene": 1007,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "support_1007_A1_cam1.npz"
+  },
+  "d3f38c07e1d0": {
+   "property": "permanence",
+   "scene": 1005,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "permanence_1005_A1_cam2.npz"
+  },
+  "e6ccf18929b9": {
+   "property": "solidity",
+   "scene": 1000,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "solidity_1000_A1_cam2.npz"
+  },
+  "018ce4005269": {
+   "property": "solidity",
+   "scene": 1011,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "solidity_1011_B1_cut.npz"
+  },
+  "924d095b3865": {
+   "property": "solidity",
+   "scene": 1009,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "solidity_1009_A2_cut.npz"
+  },
+  "05a353fbce76": {
+   "property": "support",
+   "scene": 1004,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "support_1004_A2_cam1.npz"
+  },
+  "6e592d2d879c": {
+   "property": "solidity",
+   "scene": 1012,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "solidity_1012_B2_cam2.npz"
+  },
+  "f4e33bccd4f1": {
+   "property": "permanence",
+   "scene": 1008,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "permanence_1008_B1_cam1.npz"
+  },
+  "90dcd60ef438": {
+   "property": "permanence",
+   "scene": 1000,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "permanence_1000_A1_cam1.npz"
+  },
+  "01a32d5813a2": {
+   "property": "support",
+   "scene": 1002,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "support_1002_A1_cut.npz"
+  },
+  "c0e2105f2a17": {
+   "property": "solidity",
+   "scene": 1006,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "solidity_1006_A2_cam2.npz"
+  },
+  "2aa8b21bb17b": {
+   "property": "support",
+   "scene": 1003,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "support_1003_B2_cut.npz"
+  },
+  "49e0f71474d7": {
+   "property": "support",
+   "scene": 1009,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "support_1009_B2_cam1.npz"
+  },
+  "c7dfab493416": {
+   "property": "permanence",
+   "scene": 1009,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "permanence_1009_B1_cam1.npz"
+  },
+  "4991d09cce21": {
+   "property": "support",
+   "scene": 1010,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "support_1010_B1_cam2.npz"
+  },
+  "894378463d60": {
+   "property": "solidity",
+   "scene": 1005,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "solidity_1005_B2_cam1.npz"
+  },
+  "d6faa17d4ab5": {
+   "property": "permanence",
+   "scene": 1006,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "permanence_1006_B1_cam2.npz"
+  },
+  "8be11432a8a4": {
+   "property": "permanence",
+   "scene": 1007,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "permanence_1007_B2_cut.npz"
+  },
+  "5321b0c73cc9": {
+   "property": "support",
+   "scene": 1001,
+   "combo": "A1",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "support_1001_A1_cam1.npz"
+  },
+  "d18012b1cb4a": {
+   "property": "permanence",
+   "scene": 1000,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "permanence_1000_A2_cam2.npz"
+  },
+  "40d6c2077446": {
+   "property": "permanence",
+   "scene": 1003,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "permanence_1003_A1_cam2.npz"
+  },
+  "c6e2cdf90535": {
+   "property": "permanence",
+   "scene": 1006,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "permanence_1006_B1_cut.npz"
+  },
+  "83a9bf205a61": {
+   "property": "support",
+   "scene": 1002,
+   "combo": "B1",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "support_1002_B1_cam2.npz"
+  },
+  "044da2de3c62": {
+   "property": "support",
+   "scene": 1007,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "support_1007_B2_cut.npz"
+  },
+  "d70267e50cb6": {
+   "property": "permanence",
+   "scene": 1009,
+   "combo": "A1",
+   "version": "cut",
+   "is_possible": true,
+   "source": "permanence_1009_A1_cut.npz"
+  },
+  "d827b253f53e": {
+   "property": "support",
+   "scene": 1008,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "support_1008_A1_cam2.npz"
+  },
+  "fc83a7ab96e3": {
+   "property": "solidity",
+   "scene": 1012,
+   "combo": "A1",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "solidity_1012_A1_cam2.npz"
+  },
+  "0c541d56dc48": {
+   "property": "support",
+   "scene": 1006,
+   "combo": "B1",
+   "version": "cut",
+   "is_possible": false,
+   "source": "support_1006_B1_cut.npz"
+  },
+  "8ebf03f6d867": {
+   "property": "solidity",
+   "scene": 1010,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "solidity_1010_A2_cut.npz"
+  },
+  "194f57571fb6": {
+   "property": "permanence",
+   "scene": 1004,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "permanence_1004_B2_cam1.npz"
+  },
+  "497bcda6bb93": {
+   "property": "solidity",
+   "scene": 1011,
+   "combo": "B2",
+   "version": "cut",
+   "is_possible": true,
+   "source": "solidity_1011_B2_cut.npz"
+  },
+  "b7e582373218": {
+   "property": "solidity",
+   "scene": 1005,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "solidity_1005_B1_cam1.npz"
+  },
+  "d6687c6e0f96": {
+   "property": "solidity",
+   "scene": 1003,
+   "combo": "B2",
+   "version": "cam2",
+   "is_possible": true,
+   "source": "solidity_1003_B2_cam2.npz"
+  },
+  "700337c5a60a": {
+   "property": "support",
+   "scene": 1005,
+   "combo": "A2",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "support_1005_A2_cam1.npz"
+  },
+  "a829539897bb": {
+   "property": "permanence",
+   "scene": 1001,
+   "combo": "A2",
+   "version": "cam2",
+   "is_possible": false,
+   "source": "permanence_1001_A2_cam2.npz"
+  },
+  "b57c51dbdc9a": {
+   "property": "solidity",
+   "scene": 1007,
+   "combo": "B2",
+   "version": "cam1",
+   "is_possible": true,
+   "source": "solidity_1007_B2_cam1.npz"
+  },
+  "189718203017": {
+   "property": "solidity",
+   "scene": 1001,
+   "combo": "A2",
+   "version": "cut",
+   "is_possible": false,
+   "source": "solidity_1001_A2_cut.npz"
+  },
+  "2e09aa5eb7b5": {
+   "property": "permanence",
+   "scene": 1007,
+   "combo": "B1",
+   "version": "cam1",
+   "is_possible": false,
+   "source": "permanence_1007_B1_cam1.npz"
+  }
+ }
+}

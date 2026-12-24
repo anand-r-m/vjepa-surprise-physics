@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ball clips</title>
+<meta name="claude:search" content="A short viewing task with small video clips of a toy scene with a ball. Watch 20 clips and say whether each one could happen in real life. At the end you get a short code to send back.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<style>
+:root{--bg:#fbf6ee;--card:#fffdf9;--ink:#2d261f;--soft:#6f6357;--line:#e4d8c8;--accent:#b4532a;--on:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1d1916;--card:#28231f;--ink:#f3ebe0;--soft:#bcae9e;--line:#453d35;--accent:#e58a5c;--on:#231207;color-scheme:dark}}
+:root[data-theme="light"]{--bg:#fbf6ee;--card:#fffdf9;--ink:#2d261f;--soft:#6f6357;--line:#e4d8c8;--accent:#b4532a;--on:#fff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#1d1916;--card:#28231f;--ink:#f3ebe0;--soft:#bcae9e;--line:#453d35;--accent:#e58a5c;--on:#231207;color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink)}
+body{font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:460px;margin:0 auto;padding:16px}
+[hidden]{display:none!important}
+h1{font-size:28px;margin:8px 0 12px}
+p{margin:0 0 12px}
+button{font:inherit;font-weight:600;min-height:48px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button:disabled{opacity:.4;cursor:default}
+.main{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.quiet{background:transparent;color:var(--soft)}
+.nums{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:16px}
+.nums button{min-height:52px;font-size:20px;padding:0}
+.nums button[aria-pressed="true"]{border-color:var(--accent);background:var(--accent);color:var(--on)}
+.wide{width:100%}
+.count{text-align:center;color:var(--soft);margin:0 0 8px}
+.bar{height:6px;background:var(--line);border-radius:3px;margin-bottom:12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent)}
+.stage{position:relative;width:100%;max-width:max(240px,calc(100vh - 340px));margin:0 auto;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:#3a342e}
+.stage video{display:block;width:100%;height:100%;object-fit:contain}
+.tap{position:absolute;inset:0;width:100%;border:0;border-radius:0;background:rgba(20,14,10,.35);color:#fff;font-size:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.tap b{width:72px;height:72px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center}
+.tap b:after{content:"";border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent var(--on);margin-left:6px}
+.replay{display:block;margin:10px auto;min-width:160px}
+.hint{text-align:center;color:var(--soft);font-size:16px;min-height:24px;margin:0 0 8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pair button{min-height:64px;line-height:1.25}
+.pair button.on{background:var(--accent);border-color:var(--accent);color:var(--on)}
+.back{margin-top:12px}
+.code{display:block;width:100%;font:700 26px/1.3 ui-monospace,Menlo,Consolas,monospace;text-align:center;letter-spacing:1px;padding:16px 8px;margin:0 0 12px;border:2px dashed var(--accent);border-radius:14px;background:var(--card);color:var(--ink);overflow-wrap:anywhere;-webkit-user-select:all;user-select:all}
+</style>
+</head>
+<body>
+<main>
+<section id="start">
+<h1>Ball clips</h1>
+<p>You will see 20 clips of about 4 seconds. Each shows a small toy scene with a ball. For each one, say whether what you see could happen in real life.</p>
+<p>A grey panel may come down in front of the scene, and the camera may change its position: both are normal and do not count.</p>
+<p>Go with your first impression; there is no score.</p>
+<p><strong>Which number were you given?</strong></p>
+<div class="nums" id="nums"></div>
+<button type="button" class="main wide" id="go" disabled>Start</button>
+</section>
+
+<section id="clip" hidden>
+<p class="count" id="count" aria-live="polite"></p>
+<div class="bar"><i id="fill"></i></div>
+<div class="stage">
+<video id="vid" muted playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback></video>
+<button type="button" class="tap" id="tap"><b></b><span id="taptext">Tap to play</span></button>
+</div>
+<button type="button" class="replay" id="replay" disabled>Replay</button>
+<p class="hint" id="hint"></p>
+<div class="pair">
+<button type="button" id="yes" disabled>Could happen</button>
+<button type="button" id="no" disabled>Could not happen</button>
+</div>
+<button type="button" class="quiet back" id="back">Back</button>
+</section>
+
+<section id="end" hidden>
+<h1>All done, thank you!</h1>
+<p>Your code:</p>
+<output class="code" id="code"></output>
+<button type="button" class="main wide" id="copy">Copy</button>
+<p class="hint" id="copied" aria-live="polite"></p>
+<p><strong>Send this code back to the person who gave you the link.</strong></p>
+<button type="button" class="quiet back" id="endback">Back</button>
+</section>
+</main>
+<script>
+(function(){
+"use strict";
+var LISTS = {"1":["64be1ada7faf","38ce3ee940da","eaf5c105e67a","82806beec820","c1c8f435749c","185c9860cb38","27d80bf4c739","dcae8c91ad11","2561bcfa4c4b","3f1ad83ddd2f","ed546cc36dde","cdb3f736432b","1ba6ca4533f8","7b2b37186c5e","813ec27fe9b8","7721de5c01dc","77a97bb4f03e","bd326824464f","09676791edb8","651bf3d3c110"],"2":["a693cfbad1df","1f7d7cac8b7a","921b6d49a1e0","d454938de892","37a0dca2c677","8dbb78beb2ec","73fd335c5fe5","37f7a9436041","421afc3cbfcc","f41e9114cc9b","6f1358d26d8c","279df393621f","19628e7c9506","e464a36a1fe2","84938d9169cb","bda926d695d3","2e3500de2482","b97f1a9b385d","8913dff5c23c","062880f63964"],"3":["ac57caaee9ae","9dcbef40e171","3e73c9138ac6","425c90ebd264","5317db3b5d9e","12d3e8e7b694","fe065b678eb8","283917590312","bb55cfcbad46","f120ae48b17f","3264aed550bc","2ebb9bce7338","c4c0b9066797","7be018018258","fb92f1e6e103","9ebf1a984007","f24e3ca28058","87f0ce4df43f","c58ed57843aa","c86d37bbb428"],"4":["3338738d7987","076c8463f1c2","dfd2b081b4c1","d3f38c07e1d0","e6ccf18929b9","018ce4005269","924d095b3865","05a353fbce76","6e592d2d879c","f4e33bccd4f1","90dcd60ef438","01a32d5813a2","c0e2105f2a17","2aa8b21bb17b","49e0f71474d7","c7dfab493416","4991d09cce21","894378463d60","d6faa17d4ab5","8be11432a8a4"],"5":["5321b0c73cc9","d18012b1cb4a","40d6c2077446","c6e2cdf90535","83a9bf205a61","044da2de3c62","d70267e50cb6","d827b253f53e","fc83a7ab96e3","0c541d56dc48","8ebf03f6d867","194f57571fb6","497bcda6bb93","b7e582373218","d6687c6e0f96","700337c5a60a","a829539897bb","b57c51dbdc9a","189718203017","2e09aa5eb7b5"]};
+var ABC = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+var STORE = "ballclips-1";
+var state = {n:0, at:0, on:"start", picks:{}};
+try {
+  var saved = JSON.parse(localStorage.getItem(STORE));
+  if (saved && saved.picks) state = saved;
+} catch (e) {}
+function save(){ try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) {} }
+function $(id){ return document.getElementById(id); }
+var vid = $("vid"), seen = false, shownAt = 0;
+
+function picks(){
+  if (!state.picks[state.n]) state.picks[state.n] = [];
+  return state.picks[state.n];
+}
+function done(){
+  var p = picks();
+  for (var i = 0; i < 20; i++) if (p[i] !== 0 && p[i] !== 1) return false;
+  return true;
+}
+function makeCode(){
+  var p = picks(), body = "", i, j, x;
+  for (i = 0; i < 20; i += 5) {
+    x = 0;
+    for (j = 0; j < 5; j++) x = x * 2 + p[i + j];
+    body += ABC.charAt(x);
+  }
+  var text = String(state.n) + body, h = 7;
+  for (i = 0; i < text.length; i++) h = (h * 37 + ABC.indexOf(text.charAt(i))) % 1021;
+  return state.n + "-" + body + "-" + ABC.charAt(Math.floor(h / 32)) + ABC.charAt(h % 32);
+}
+
+function show(){
+  if (state.on !== "start" && !LISTS[state.n]) state.on = "start";
+  if (state.on === "end" && !done()) state.on = "clip";
+  $("start").hidden = state.on !== "start";
+  $("clip").hidden = state.on !== "clip";
+  $("end").hidden = state.on !== "end";
+  if (state.on !== "clip") vid.pause();
+  if (state.on === "start") {
+    var b = $("nums").children;
+    for (var i = 0; i < b.length; i++) b[i].setAttribute("aria-pressed", String(i + 1 === state.n));
+    $("go").disabled = !LISTS[state.n];
+  } else if (state.on === "clip") {
+    load();
+  } else {
+    $("code").textContent = makeCode();
+    $("copied").textContent = "";
+  }
+  save();
+  window.scrollTo(0, 0);
+}
+
+function buttons(){
+  var p = picks()[state.at];
+  $("yes").disabled = $("no").disabled = !seen;
+  $("replay").disabled = !seen;
+  $("yes").className = p === 1 ? "on" : "";
+  $("no").className = p === 0 ? "on" : "";
+  $("yes").setAttribute("aria-pressed", String(p === 1));
+  $("no").setAttribute("aria-pressed", String(p === 0));
+}
+function overlay(text){
+  $("tap").hidden = !text;
+  if (text) $("taptext").textContent = text;
+}
+function load(){
+  var p = picks()[state.at];
+  seen = p === 0 || p === 1;
+  shownAt = Date.now();
+  $("count").textContent = "clip " + (state.at + 1) + " of 20";
+  $("fill").style.width = (state.at + 1) * 5 + "%";
+  $("hint").textContent = seen ? "You can change your choice." : "Watch to the end, then choose.";
+  vid.muted = true;
+  vid.src = "clips/" + LISTS[state.n][state.at] + ".mp4";
+  vid.load();
+  overlay("Tap to play");
+  buttons();
+}
+function play(){
+  overlay("");
+  vid.muted = true;
+  var r = vid.play();
+  if (r && r.catch) r.catch(function(){ overlay("Tap to play"); });
+}
+
+$("tap").onclick = function(){
+  if (vid.error) vid.load();
+  play();
+};
+$("replay").onclick = function(){
+  try { vid.currentTime = 0; } catch (e) {}
+  play();
+};
+vid.addEventListener("ended", function(){
+  seen = true;
+  $("hint").textContent = "Now choose.";
+  buttons();
+});
+vid.addEventListener("pause", function(){
+  if (!vid.ended && vid.currentTime > 0 && state.on === "clip") overlay("Tap to continue");
+});
+vid.addEventListener("error", function(){
+  if (state.on === "clip" && vid.getAttribute("src")) overlay("Could not load. Tap to try again");
+});
+
+function choose(x){
+  if (!seen || Date.now() - shownAt < 300) return;
+  picks()[state.at] = x;
+  if (state.at < 19) state.at++;
+  else if (done()) state.on = "end";
+  show();
+}
+$("yes").onclick = function(){ choose(1); };
+$("no").onclick = function(){ choose(0); };
+$("back").onclick = function(){
+  if (state.at > 0) state.at--; else state.on = "start";
+  show();
+};
+$("endback").onclick = function(){ state.on = "clip"; state.at = 19; show(); };
+
+[1,2,3,4,5].forEach(function(n){
+  var b = document.createElement("button");
+  b.type = "button";
+  b.textContent = n;
+  b.onclick = function(){ state.n = n; show(); };
+  $("nums").appendChild(b);
+});
+$("go").onclick = function(){
+  var p = picks(), i = 0;
+  while (i < 19 && (p[i] === 0 || p[i] === 1)) i++;
+  state.at = i;
+  state.on = done() ? "end" : "clip";
+  show();
+};
+
+function selectCode(){
+  var r = document.createRange();
+  r.selectNodeContents($("code"));
+  var s = window.getSelection();
+  s.removeAllRanges();
+  s.addRange(r);
+}
+function fallback(){
+  selectCode();
+  var ok = false;
+  try { ok = document.execCommand("copy"); } catch (e) {}
+  $("copied").textContent = ok ? "Copied." : "Press and hold the code to copy it.";
+}
+$("copy").onclick = function(){
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText($("code").textContent)
+      .then(function(){ $("copied").textContent = "Copied."; }, fallback);
+  } else fallback();
+};
+
+show();
+})();
+</script>
+</body>
+</html>

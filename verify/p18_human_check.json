@@ -1,0 +1,218 @@
+{
+ "all_checks_pass": true,
+ "checks": {
+  "codes": 4,
+  "checksums_valid": 4,
+  "viewer_numbers_distinct": true,
+  "page_order_equals_key": true,
+  "page_template_equals_make_page": true,
+  "per_viewer": {
+   "1": {
+    "clips": 20,
+    "distinct": 20,
+    "possible": 10,
+    "impossible": 10,
+    "max_clips_per_scene": 1,
+    "answered": false
+   },
+   "2": {
+    "clips": 20,
+    "distinct": 20,
+    "possible": 10,
+    "impossible": 10,
+    "max_clips_per_scene": 1,
+    "answered": true
+   },
+   "3": {
+    "clips": 20,
+    "distinct": 20,
+    "possible": 10,
+    "impossible": 10,
+    "max_clips_per_scene": 1,
+    "answered": true
+   },
+   "4": {
+    "clips": 20,
+    "distinct": 20,
+    "possible": 10,
+    "impossible": 10,
+    "max_clips_per_scene": 1,
+    "answered": true
+   },
+   "5": {
+    "clips": 20,
+    "distinct": 20,
+    "possible": 10,
+    "impossible": 10,
+    "max_clips_per_scene": 1,
+    "answered": true
+   }
+  },
+  "truth_follows_combo_rule": 100,
+  "key_clips": 100,
+  "key_fields_match_source_name": 100,
+  "truth_equals_flag_in_source_file": 100,
+  "mp4_closest_to_named_clip": 100
+ },
+ "counts": {
+  "overall": {
+   "correct": 71,
+   "total": 80,
+   "share": 88.75,
+   "second_count_agrees": true
+  },
+  "solidity": {
+   "correct": 24,
+   "total": 27,
+   "share": 88.88888888888889,
+   "second_count_agrees": true
+  },
+  "support": {
+   "correct": 25,
+   "total": 26,
+   "share": 96.15384615384616,
+   "second_count_agrees": true
+  },
+  "permanence": {
+   "correct": 22,
+   "total": 27,
+   "share": 81.48148148148148,
+   "second_count_agrees": true
+  },
+  "cut": {
+   "correct": 22,
+   "total": 26,
+   "share": 84.61538461538461,
+   "second_count_agrees": true
+  },
+  "nocut": {
+   "correct": 49,
+   "total": 54,
+   "share": 90.74074074074075,
+   "second_count_agrees": true
+  },
+  "possible": {
+   "correct": 40,
+   "total": 40,
+   "share": 100.0,
+   "second_count_agrees": true
+  },
+  "impossible": {
+   "correct": 31,
+   "total": 40,
+   "share": 77.5,
+   "second_count_agrees": true
+  },
+  "viewer2": {
+   "correct": 20,
+   "total": 20,
+   "share": 100.0,
+   "second_count_agrees": true
+  },
+  "viewer3": {
+   "correct": 20,
+   "total": 20,
+   "share": 100.0,
+   "second_count_agrees": true
+  },
+  "viewer4": {
+   "correct": 17,
+   "total": 20,
+   "share": 85.0,
+   "second_count_agrees": true
+  },
+  "viewer5": {
+   "correct": 14,
+   "total": 20,
+   "share": 70.0,
+   "second_count_agrees": true
+  }
+ },
+ "errors": {
+  "possible_called_impossible": 0,
+  "impossible_called_possible": 9,
+  "list": [
+   {
+    "viewer": "4",
+    "pos": 10,
+    "property": "permanence",
+    "scene": 1008,
+    "combo": "B1",
+    "version": "cam1",
+    "said": "could happen"
+   },
+   {
+    "viewer": "4",
+    "pos": 16,
+    "property": "permanence",
+    "scene": 1009,
+    "combo": "B1",
+    "version": "cam1",
+    "said": "could happen"
+   },
+   {
+    "viewer": "4",
+    "pos": 19,
+    "property": "permanence",
+    "scene": 1006,
+    "combo": "B1",
+    "version": "cam2",
+    "said": "could happen"
+   },
+   {
+    "viewer": "5",
+    "pos": 4,
+    "property": "permanence",
+    "scene": 1006,
+    "combo": "B1",
+    "version": "cut",
+    "said": "could happen"
+   },
+   {
+    "viewer": "5",
+    "pos": 10,
+    "property": "support",
+    "scene": 1006,
+    "combo": "B1",
+    "version": "cut",
+    "said": "could happen"
+   },
+   {
+    "viewer": "5",
+    "pos": 11,
+    "property": "solidity",
+    "scene": 1010,
+    "combo": "A2",
+    "version": "cut",
+    "said": "could happen"
+   },
+   {
+    "viewer": "5",
+    "pos": 14,
+    "property": "solidity",
+    "scene": 1005,
+    "combo": "B1",
+    "version": "cam1",
+    "said": "could happen"
+   },
+   {
+    "viewer": "5",
+    "pos": 19,
+    "property": "solidity",
+    "scene": 1001,
+    "combo": "A2",
+    "version": "cut",
+    "said": "could happen"
+   },
+   {
+    "viewer": "5",
+    "pos": 20,
+    "property": "permanence",
+    "scene": 1007,
+    "combo": "B1",
+    "version": "cam1",
+    "said": "could happen"
+   }
+  ]
+ }
+}

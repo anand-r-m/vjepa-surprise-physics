@@ -64,6 +64,13 @@ To score clips again: `python scripts/pack_physcut.py --src data/physcut/main --
   cmp runs_flat/latent_ideal.json results/analysis/physcut_latent_ideal.json
   ```
 
+## Small human check
+Four adult volunteers, not told the purpose, each judged 20 pilot clips: 71 of 80 answers were correct. They accepted all 40 possible clips and also 9 of the 40 impossible ones. Protocol, written before any answer came in: `notes/HUMAN_CHECK.md` (one sentence about who agreed to the check is left out here). No personal data were collected.
+```bash
+python results/human_check/score_codes.py results/human_check/codes.txt
+```
+`results/human_check/key.json` holds the clip lists and the right answers. `verify/p18_human_check.py` is the independent count; it needs the pilot clips. Keys `human_check_*` in `results/VERIFIED.json`.
+
 ## Not included, and why
 - PhysCut clips: large, and the generator reproduces them.
 - IntPhys and IntPhys 2 videos or frames: their licences do not allow redistribution.

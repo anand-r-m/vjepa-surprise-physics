@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-24",
- "generator": "verify/p7_make_verified.py (values from verify/p7_recompute.json = verifier code, no src/analysis; status from verify/p7_compare.md) + verify/p8_make_verified.py (P8: M2 dose, ablations, T5/T6 extras, M0r, flip CIs; values from verify/p8_recompute.json) + verify/p10_make_verified.py (P10: exploratory splice analyses; values from verify/p10_recompute.json) + verify/p12_make_verified.py (P12: exploratory render-noise seam runs; values from verify/p12_seam_recompute.json) + verify/p14_physcut_make_verified.py (P14: PhysCut main set; values from verify/p13_physcut_main.json) + verify/p15_paper_audit.py (P15: ICACCP paper audit; status and note of printed seam_* entries, new control entries) + verify/p16_latent_ideal.py (P16: latent ideal predictor, two IntPhys differences)",
+ "generator": "verify/p7_make_verified.py (values from verify/p7_recompute.json = verifier code, no src/analysis; status from verify/p7_compare.md) + verify/p8_make_verified.py (P8: M2 dose, ablations, T5/T6 extras, M0r, flip CIs; values from verify/p8_recompute.json) + verify/p10_make_verified.py (P10: exploratory splice analyses; values from verify/p10_recompute.json) + verify/p12_make_verified.py (P12: exploratory render-noise seam runs; values from verify/p12_seam_recompute.json) + verify/p14_physcut_make_verified.py (P14: PhysCut main set; values from verify/p13_physcut_main.json) + verify/p15_paper_audit.py (P15: ICACCP paper audit; status and note of printed seam_* entries, new control entries) + verify/p16_latent_ideal.py (P16: latent ideal predictor, two IntPhys differences) + verify/p18_human_check.py (P18: human legibility check)",
  "conventions": "tie-half primary; tau_m = 2e-4 x median score (mean agg for clean/H1, full-clip max for H2/H3); bootstrap seed 20261015, 10,000 scene-cluster draws stratified by block; percentages in % units, pp = absolute percentage points",
  "status_legend": {
   "verified": "verifier recompute agrees with results/analysis within tolerance (and with the prereg where it quotes a value)",
@@ -33533,6 +33533,626 @@
    "exploratory": true,
    "note": "95% interval of seam_diff.M2.model_minus_copylast224_seamfix.quad.tiehalf. EXPLORATORY (post-hoc, not preregistered; notes/SEAM_EXPLORATORY.md). V-JEPA 2 minus copy-last-frame, both on the repaired videos, sets, tiehalf. Copy-last is the 224 px version (B2 of the M1 runs), the row printed in Table 1; seam_diff.M2.model_minus_copylast_seamfix.* uses 256 px. CI: 10,000 resamples of 90 sets, block-stratified, seed 20261015. Same point in verify/p15_paper_audit.py.",
    "compared_with": "verify/p16_latent_ideal.py (second computation in the same script: other bootstrap draws)"
+  },
+  {
+   "key": "human_check_n_viewers",
+   "value": 4,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Viewers with a finished set (a code exists only after all 20 answers).",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_viewer_numbers",
+   "value": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "ci": null,
+   "unit": "list",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Viewer numbers for which a code came back; the page has lists for numbers 1 to 5.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_n_answers",
+   "value": 80,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. All answers, 20 per viewer.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_overall",
+   "value": 71,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, all clips, out of 80.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_overall",
+   "value": 80,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, all clips.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_overall",
+   "value": 88.75,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, all clips: 71 of 80.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_solidity",
+   "value": 24,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, solidity, out of 27.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_solidity",
+   "value": 27,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, solidity.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_solidity",
+   "value": 88.88888888888889,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, solidity: 24 of 27.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_support",
+   "value": 25,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, support, out of 26.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_support",
+   "value": 26,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, support.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_support",
+   "value": 96.15384615384616,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, support: 25 of 26.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_permanence",
+   "value": 22,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, object persistence, out of 27.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_permanence",
+   "value": 27,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, object persistence.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_permanence",
+   "value": 81.48148148148148,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, object persistence: 22 of 27.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_cut",
+   "value": 22,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, clips with a camera cut, out of 26.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_cut",
+   "value": 26,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, clips with a camera cut.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_cut",
+   "value": 84.61538461538461,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, clips with a camera cut: 22 of 26.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_nocut",
+   "value": 49,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, clips without a cut (cam1 and cam2), out of 54.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_nocut",
+   "value": 54,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, clips without a cut (cam1 and cam2).",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_nocut",
+   "value": 90.74074074074075,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, clips without a cut (cam1 and cam2): 49 of 54.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_possible",
+   "value": 40,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, possible clips (A1, B2), out of 40.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_possible",
+   "value": 40,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, possible clips (A1, B2).",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_possible",
+   "value": 100.0,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, possible clips (A1, B2): 40 of 40.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_impossible",
+   "value": 31,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, impossible clips (A2, B1), out of 40.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_impossible",
+   "value": 40,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, impossible clips (A2, B1).",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_impossible",
+   "value": 77.5,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, impossible clips (A2, B1): 31 of 40.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_viewer2",
+   "value": 20,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 2, out of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_viewer2",
+   "value": 20,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, viewer number 2.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_viewer2",
+   "value": 100.0,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 2: 20 of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_viewer3",
+   "value": 20,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 3, out of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_viewer3",
+   "value": 20,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, viewer number 3.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_viewer3",
+   "value": 100.0,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 3: 20 of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_viewer4",
+   "value": 17,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 4, out of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_viewer4",
+   "value": 20,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, viewer number 4.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_viewer4",
+   "value": 85.0,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 4: 17 of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_correct_viewer5",
+   "value": 14,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 5, out of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_total_viewer5",
+   "value": 20,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Answers, viewer number 5.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_share_viewer5",
+   "value": 70.0,
+   "ci": null,
+   "unit": "%",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Correct answers, viewer number 5: 14 of 20.",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_errors_possible_called_impossible",
+   "value": 0,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Possible clips answered \"could not happen\".",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
+  },
+  {
+   "key": "human_check_errors_impossible_called_possible",
+   "value": 9,
+   "ci": null,
+   "unit": "count",
+   "sources": [
+    "results/human_check/codes.txt",
+    "results/human_check/key.json"
+   ],
+   "tolerance": "exact",
+   "status": "verified",
+   "exploratory": true,
+   "note": "Small human legibility check (notes/HUMAN_CHECK.md): not in the frozen plan, pilot scenes, volunteers. Descriptive only, no interval. Impossible clips answered \"could happen\".",
+   "compared_with": "verify/p18_human_check.py (second count in the same script)"
   }
  ]
 }
