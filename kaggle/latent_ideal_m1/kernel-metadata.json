@@ -1,0 +1,15 @@
+{
+  "id": "anandrodriguezmenon/vjepa-physcut-latent-ideal-m1",
+  "title": "vjepa-physcut-latent-ideal-m1",
+  "code_file": "run.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [
+    "anandrodriguezmenon/physcut-main"
+  ],
+  "competition_sources": [],
+  "kernel_sources": []
+}

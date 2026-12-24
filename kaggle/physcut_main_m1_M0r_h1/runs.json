@@ -1,0 +1,26 @@
+{
+ "group": "physcut_main_m1_M0r_h1",
+ "dev_dataset": "physcut-main",
+ "note": "PhysCut MAIN set",
+ "runs": [
+  {
+   "run_id": "MAIN_M0r_physcut_s1_h1",
+   "model": "M0r",
+   "dataset": "physcut",
+   "frame_step": 2,
+   "edit": null,
+   "seed": 1,
+   "members": "all",
+   "baselines": false,
+   "store_feats": false,
+   "precision": "fp16",
+   "n_gpus": 2,
+   "init_seed": 0,
+   "half": 1,
+   "versions": [
+    "cam1",
+    "cam2"
+   ]
+  }
+ ]
+}

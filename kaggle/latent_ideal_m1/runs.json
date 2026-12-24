@@ -1,0 +1,10 @@
+{
+ "group": "latent_ideal_m1",
+ "note": "EXPLORATORY: latent ideal predictor (notes/PHYSCUT_LATENT_IDEAL.md)",
+ "models": [
+  "M1",
+  "M1H"
+ ],
+ "hard_hours": 1.9,
+ "soft_hours": 1.8
+}

@@ -1,0 +1,21 @@
+{
+ "group": "physcut_pilot_m2",
+ "dev_dataset": "physcut-pilot",
+ "note": "PhysCut PILOT; not confirmatory",
+ "runs": [
+  {
+   "run_id": "PILOT_M2_physcut_s1",
+   "model": "M2",
+   "dataset": "physcut",
+   "frame_step": 2,
+   "edit": null,
+   "seed": 1,
+   "members": "all",
+   "baselines": true,
+   "store_feats": false,
+   "precision": "fp16",
+   "n_gpus": 2,
+   "latent_copy": true
+  }
+ ]
+}

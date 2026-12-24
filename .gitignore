@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv*/
+runs_flat/
+external/
+# rendered clips: regenerate them, do not commit them
+data/physcut/**/*_A[12]_*.npz
+data/physcut/**/*_B[12]_*.npz
+data/physcut/**/scenes/
+kaggle/datasets/physcut-*/*.npz

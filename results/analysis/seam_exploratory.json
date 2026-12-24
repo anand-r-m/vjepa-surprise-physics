@@ -1,0 +1,314 @@
+{
+ "M1 | original": {
+  "pair": [
+   81.1,
+   76.1,
+   86.1
+  ],
+  "quad": [
+   94.4,
+   88.9,
+   98.9
+  ],
+  "near_ties": 7
+ },
+ "M1 | original + blur": {
+  "pair": [
+   70.6,
+   65.6,
+   75.6
+  ],
+  "quad": [
+   96.7,
+   92.2,
+   100.0
+  ],
+  "near_ties": 20
+ },
+ "M1 | seam removed": {
+  "pair": [
+   66.1,
+   60.6,
+   71.1
+  ],
+  "quad": [
+   85.6,
+   77.8,
+   92.2
+  ],
+  "near_ties": 43
+ },
+ "M1 | seam only": {
+  "pair": [
+   86.1,
+   80.6,
+   91.1
+  ],
+  "quad": [
+   91.1,
+   84.4,
+   96.7
+  ],
+  "near_ties": 13
+ },
+ "M1 | seam removed + blur": {
+  "pair": [
+   64.4,
+   59.4,
+   69.4
+  ],
+  "quad": [
+   86.7,
+   78.9,
+   93.3
+  ],
+  "near_ties": 38
+ },
+ "copy-last (M1 input) | original": {
+  "pair": [
+   76.1,
+   71.1,
+   81.1
+  ],
+  "quad": [
+   93.3,
+   87.8,
+   97.8
+  ],
+  "near_ties": 59
+ },
+ "copy-last (M1 input) | original + blur": {
+  "pair": [
+   71.1,
+   66.1,
+   76.1
+  ],
+  "quad": [
+   81.1,
+   72.2,
+   88.9
+  ],
+  "near_ties": 90
+ },
+ "copy-last (M1 input) | seam removed": {
+  "pair": [
+   58.3,
+   53.9,
+   62.8
+  ],
+  "quad": [
+   55.6,
+   45.6,
+   65.6
+  ],
+  "near_ties": 90
+ },
+ "copy-last (M1 input) | seam only": {
+  "pair": [
+   99.4,
+   98.3,
+   100.0
+  ],
+  "quad": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "near_ties": 121
+ },
+ "copy-last (M1 input) | seam removed + blur": {
+  "pair": [
+   57.2,
+   52.8,
+   61.7
+  ],
+  "quad": [
+   48.9,
+   38.9,
+   58.9
+  ],
+  "near_ties": 93
+ },
+ "M1H | original": {
+  "pair": [
+   87.8,
+   83.3,
+   92.2
+  ],
+  "quad": [
+   98.9,
+   96.7,
+   100.0
+  ],
+  "near_ties": 3
+ },
+ "M1H | seam removed": {
+  "pair": [
+   72.2,
+   66.1,
+   78.3
+  ],
+  "quad": [
+   83.3,
+   75.6,
+   90.0
+  ],
+  "near_ties": 23
+ },
+ "M1H | seam only": {
+  "pair": [
+   94.4,
+   90.0,
+   97.8
+  ],
+  "quad": [
+   95.6,
+   91.1,
+   98.9
+  ],
+  "near_ties": 4
+ },
+ "M1H | seam removed + blur": {
+  "pair": [
+   73.9,
+   68.3,
+   79.4
+  ],
+  "quad": [
+   86.7,
+   78.9,
+   93.3
+  ],
+  "near_ties": 24
+ },
+ "M2 | original": {
+  "pair": [
+   60.6,
+   53.9,
+   67.2
+  ],
+  "quad": [
+   70.0,
+   60.0,
+   78.9
+  ],
+  "near_ties": 16
+ },
+ "M2 | original + blur": {
+  "pair": [
+   79.4,
+   74.4,
+   84.4
+  ],
+  "quad": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "near_ties": 15
+ },
+ "M2 | seam removed": {
+  "pair": [
+   58.3,
+   53.3,
+   63.3
+  ],
+  "quad": [
+   55.6,
+   45.6,
+   65.6
+  ],
+  "near_ties": 14
+ },
+ "M2 | seam only": {
+  "pair": [
+   65.6,
+   57.2,
+   73.3
+  ],
+  "quad": [
+   64.4,
+   54.4,
+   74.4
+  ],
+  "near_ties": 21
+ },
+ "M2 | seam removed + blur": {
+  "pair": [
+   61.7,
+   56.1,
+   67.2
+  ],
+  "quad": [
+   76.7,
+   67.8,
+   85.6
+  ],
+  "near_ties": 18
+ },
+ "copy-last (M2 input) | original": {
+  "pair": [
+   76.1,
+   71.1,
+   81.1
+  ],
+  "quad": [
+   92.2,
+   86.7,
+   97.8
+  ],
+  "near_ties": 58
+ },
+ "copy-last (M2 input) | original + blur": {
+  "pair": [
+   71.1,
+   66.1,
+   76.1
+  ],
+  "quad": [
+   81.1,
+   72.2,
+   88.9
+  ],
+  "near_ties": 90
+ },
+ "copy-last (M2 input) | seam removed": {
+  "pair": [
+   58.3,
+   53.9,
+   62.8
+  ],
+  "quad": [
+   56.7,
+   46.7,
+   66.7
+  ],
+  "near_ties": 89
+ },
+ "copy-last (M2 input) | seam only": {
+  "pair": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "quad": [
+   100.0,
+   100.0,
+   100.0
+  ],
+  "near_ties": 121
+ },
+ "copy-last (M2 input) | seam removed + blur": {
+  "pair": [
+   56.7,
+   52.2,
+   61.1
+  ],
+  "quad": [
+   44.4,
+   34.4,
+   54.4
+  ],
+  "near_ties": 93
+ }
+}
